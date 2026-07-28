@@ -1,0 +1,21 @@
+{
+  "expected_sheets": [
+    "主营业务成本倒轧表",
+    "成本流转",
+    "未分配事项",
+    "凭证追溯",
+    "科目映射",
+    "原始控制总额"
+  ],
+  "expected_main_table_title": "主营业务成本倒轧表",
+  "expected_main_table_headers": [
+    "项目内容", "计算说明", "数据来源", "索引号",
+    "未审数", "审计调整", "审定数", "上期数"
+  ],
+  "rules": {
+    "no_merged_cells": true,
+    "no_real_customer_data": true,
+    "conclusion_area_blank": true,
+    "formula_injection_protected": true
+  }
+}

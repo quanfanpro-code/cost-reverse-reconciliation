@@ -1,0 +1,4 @@
+interface:
+  display_name: "主营业务成本倒扎"
+  short_description: "从序时账分析成本流转，资料完整时生成倒扎勾稽"
+  default_prompt: "使用 cost-reverse-reconciliation 检查我上传的序时账，先告诉我还缺哪些资料，再生成成本流转分析或主营业务成本倒扎表。"

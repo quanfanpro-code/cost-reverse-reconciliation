@@ -1,0 +1,9 @@
+# 标准模板槽位映射 v1
+# 把业务槽位映射到 Sheet 名，renderer 通过槽位名取 Sheet，不写死 Sheet 名
+slots:
+  reconciliation_table: 主营业务成本倒轧表
+  flow_table: 成本流转
+  unresolved_table: 未分配事项
+  source_trace_table: 凭证追溯
+  account_mapping_sheet: 科目映射
+  control_totals_sheet: 原始控制总额

@@ -1,0 +1,32 @@
+{
+  "input_files": [
+    {
+      "path": "C:/Users/27651/Desktop/WPH-skills/cost-reverse-reconciliation/tests/fixtures/simple_flow_gbk.tsv",
+      "entity": "测试制造有限公司",
+      "ledger": "默认账套"
+    }
+  ],
+  "period_start": "2025-01",
+  "period_end": "2025-12",
+  "account_role_overrides": {},
+  "output_mode": "FULL_RECONCILIATION",
+  "reconciliation_inputs": {
+    "finished_goods_open": "1500",
+    "finished_goods_close": "1000",
+    "wip_open": "200",
+    "wip_close": "0",
+    "completion_input": "500",
+    "purchased_goods": "0",
+    "other_increase": "0",
+    "non_sales_issue": "0",
+    "other_decrease": "0",
+    "direct_material": "300",
+    "direct_labor": "0",
+    "overhead_applied": "0",
+    "other_input": "0",
+    "non_completion_transfer": "0"
+  },
+  "template_path": null,
+  "template_mapping_path": null,
+  "output_path": "C:/Users/27651/Desktop/WPH-skills/cost-reverse-reconciliation/examples/full_reconciliation.xlsx"
+}
